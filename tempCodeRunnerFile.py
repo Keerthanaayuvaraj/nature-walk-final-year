@@ -1,0 +1,1 @@
+tree_model = 'assets/nature/scene.gltf'

@@ -1,0 +1,6 @@
+*.bin
+Library/
+Temp/
+Build/
+Builds/
+.DS_Store
